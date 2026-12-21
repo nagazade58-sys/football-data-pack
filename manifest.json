@@ -1,0 +1,21 @@
+{
+  "name": "Football Data Pack",
+  "version": "1.0.0",
+  "data": {
+    "players": "players.json",
+    "clubs": "clubs.json",
+    "nationalTeams": "national_teams.json",
+    "leagues": "leagues.json",
+    "stadiums": "stadiums.json",
+    "kits": "kits.json",
+    "trophies": "trophies.json",
+    "advertisements": "advertisements.json"
+  },
+  "images": {
+    "clubLogos": "images/club-logos/",
+    "nationalLogos": "images/national-logos/",
+    "stadiums": "images/stadiums/",
+    "kits": "images/kits/",
+    "trophies": "images/trophies/"
+  }
+}
